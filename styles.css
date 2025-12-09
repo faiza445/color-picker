@@ -1,0 +1,21 @@
+.color-box{
+    width: 250px;
+    height: 250px;
+    
+    border: 2px solid #000;
+}
+.container{
+    background-image: url(./HD-wallpaper-abstract-art-colorful-colors-design-illustration-light-theme-and-mobile-background.jpg);
+background-size: cover;
+align-items: center;
+    justify-content: center;
+height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+h1{
+    text-align: center;
+    color: rgb(14, 37, 242);
+    
+    font-size: 60px;
+}
